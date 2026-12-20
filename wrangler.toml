@@ -1,0 +1,21 @@
+name = "valiance-fps"
+main = "worker/index.ts"
+compatibility_date = "2026-03-01"
+
+[assets]
+directory = "./dist"
+binding = "ASSETS"
+not_found_handling = "single-page-application"
+
+# SQLite-backed Durable Object (works on Cloudflare Workers Free Plan too!)
+[[durable_objects.bindings]]
+name = "VALIANCE_ROOM"
+class_name = "ValianceRoom"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["ValianceRoom"]
+
+[vars]
+# Optional: comma-separated extra allowed origins for WebSocket upgrades (same-origin is always allowed)
+ALLOWED_ORIGINS = ""

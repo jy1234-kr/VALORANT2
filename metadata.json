@@ -1,0 +1,6 @@
+{
+  "name": "Valiance — Tactical 3D FPS",
+  "description": "A 3D tactical first-person shooter inspired by Valorant featuring agents with unique abilities, a buy-phase weapon economy, and Spike plant/defuse round combat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
